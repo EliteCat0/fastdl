@@ -1,4 +1,4 @@
-name: Deploy FastDL to Pages
+name: fastdl
 on:
   push:
     branches: ["main"]
@@ -10,7 +10,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ https://github.com/EliteCat0/fastd/tf }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
